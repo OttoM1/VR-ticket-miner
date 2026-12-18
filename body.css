@@ -65,15 +65,15 @@ left: 0;
     }
 
     25% {
-        transform: scaleX(1.09) translateX(8px);
+        transform: scaleX(1.14) translateX(8px);
     }
 
     50% {
-        transform: scaleX(1.18) translateX(18px);
+        transform: scaleX(1.23) translateX(18px);
     }
 
     75% {
-        transform: scaleX(1.09) translateX(8px);
+        transform: scaleX(1.12) translateX(8px);
     }
 
     100% {
@@ -86,9 +86,9 @@ left: 0;
             animation: bodyPulse 18s linear infinite;
         }
 }
-@media screen and (man-width: 690px) {
+@media screen and (max-width: 690px) {
     .body::before {
-        animation: bodyPulse690 16s linear infinite;
+        animation: bodyPulse690 16s linear infinite !important;
     }
 }
     .body::before {
@@ -294,10 +294,17 @@ left: 0;
         margin-bottom: 0.25rem;
     }
 
-    .app-shell .time-grid {
+    .app-shell {
         grid-template-columns: 1fr;
         max-width: 100%;
         overflow-x: hidden;
+    }
+
+    .time-grid {
+grid-template-columns: 1fr;
+    max-width: 80%;
+    justify-self: left;
+    overflow-x: hidden;
     }
 
     .app-shell pre code {
